@@ -1,0 +1,37 @@
+{
+  "name": "brownfield-onboarding",
+  "version": "0.1.0",
+  "description": "An Agent Skill for evidence-backed understanding and documentation of existing codebases.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yumarea/brownfield-onboarding.git"
+  },
+  "homepage": "https://github.com/yumarea/brownfield-onboarding#readme",
+  "bugs": {
+    "url": "https://github.com/yumarea/brownfield-onboarding/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "brownfield",
+    "legacy-code",
+    "onboarding",
+    "documentation"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "SKILL.md",
+    "assets/brownfield-progress.json",
+    "assets/unit-understanding-template.md",
+    "references/aicg.md",
+    "references/workflow.md"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "status": "scanned-baseline",
+  "boundary": "Scanner evidence is a baseline. Behavioral meaning requires code review and verification.",
+  "units": [
+    {
+      "id": "root",
+      "path": ".",
+      "documentation": "docs/development/root.md",
+      "readme": "README.md",
+      "status": "pending",
+      "verifiedCommands": [],
+      "gaps": [
+        "Business semantics and entrypoints not yet inspected from source."
+      ]
+    }
+  ]
+}
