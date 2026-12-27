@@ -1,7 +1,7 @@
 {
   "name": "brownfield-onboarding",
-  "version": "0.1.0",
-  "description": "An Agent Skill for evidence-backed understanding and documentation of existing codebases.",
+  "version": "0.1.1",
+  "description": "An Agent Skill for tracing how an existing codebase works and writing module guides that cite source code, API contracts and tests.",
   "type": "module",
   "license": "Apache-2.0",
   "repository": {
@@ -17,7 +17,13 @@
     "brownfield",
     "legacy-code",
     "onboarding",
-    "documentation"
+    "documentation",
+    "codebase-analysis",
+    "code-comprehension",
+    "developer-onboarding",
+    "technical-documentation",
+    "codex",
+    "aicg"
   ],
   "engines": {
     "node": ">=22"
